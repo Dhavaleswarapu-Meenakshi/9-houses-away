@@ -83,7 +83,7 @@ This project can be hosted for free using **GitHub Pages**.
 Once deployment is complete, the website will be available at:
 
 ```text
-https://YOUR-USERNAME.github.io/9-houses-away/
+https://dhavaleswarapu-meenakshi.github.io/9-houses-away/
 ```
 
 ## 🔒 Privacy & Compatibility
