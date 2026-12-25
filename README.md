@@ -57,7 +57,7 @@ No installation, package manager, or build process is required.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/9-houses-away.git
+   git clone https://github.com/Dhavaleswarapu-Meenakshi/9-houses-away.git
    ```
 
 2. Navigate to the project directory:
