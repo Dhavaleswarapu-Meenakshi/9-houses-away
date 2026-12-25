@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="CAW-CAW embarrassed">
+  <ellipse cx="110" cy="198" rx="46" ry="8" fill="#10291e" opacity="0.16"/>
+  <!-- Cute sweat drop -->
+  <path d="M156,64 Q166,78 156,84 Q146,78 156,64 Z" fill="#7dc4e0"/>
+  <!-- Tail -->
+  <path d="M74,148 L36,162 L44,144 L34,136 L72,134 Z" fill="#191e22"/>
+  <!-- Feet slightly inward -->
+  <g stroke="#c98c1e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M98,174 L98,193 M98,193 L86,196 M98,193 L98,198 M98,193 L109,196"/>
+    <path d="M122,174 L122,193 M122,193 L111,196 M122,193 L122,198 M122,193 L134,196"/>
+  </g>
+  <!-- Body -->
+  <ellipse cx="110" cy="134" rx="48" ry="50" fill="#1e2429"/>
+  <ellipse cx="112" cy="142" rx="33" ry="34" fill="#2d363e"/>
+  <!-- Head -->
+  <circle cx="110" cy="84" r="39" fill="#1e2429"/>
+  <!-- Santa Hat -->
+  <path d="M72,62 C78,24 128,12 162,36 C168,42 174,52 172,60 C158,48 136,44 114,50 Z" fill="#b62a35"/>
+  <rect x="68" y="54" width="84" height="16" rx="8" fill="#fdf6e8"/>
+  <circle cx="172" cy="60" r="10" fill="#fdf6e8"/>
+  <!-- Sheepish side-eyes -->
+  <circle cx="96" cy="84" r="11" fill="#fffdf8"/>
+  <circle cx="124" cy="84" r="11" fill="#fffdf8"/>
+  <circle cx="92" cy="85" r="4.8" fill="#171b1f"/>
+  <circle cx="120" cy="85" r="4.8" fill="#171b1f"/>
+  <circle cx="93.5" cy="83" r="1.8" fill="#ffffff"/>
+  <circle cx="121.5" cy="83" r="1.8" fill="#ffffff"/>
+  <!-- Worried brows -->
+  <path d="M84,74 Q94,71 104,67" stroke="#121619" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M116,67 Q126,71 136,74" stroke="#121619" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Blushing cheeks -->
+  <ellipse cx="81" cy="95" rx="8" ry="4.5" fill="#d96b73" opacity="0.72"/>
+  <ellipse cx="139" cy="95" rx="8" ry="4.5" fill="#d96b73" opacity="0.72"/>
+  <!-- Beak -->
+  <path d="M99,96 L121,96 L110,111 Z" fill="#ebb23d" stroke="#c98c1e" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Scarf -->
+  <path d="M77,115 Q110,127 143,115" fill="none" stroke="#b62a35" stroke-width="10" stroke-linecap="round"/>
+  <path d="M126,119 L132,146 L142,142 L135,117 Z" fill="#a1222c"/>
+  <!-- Both wings shyly tucked near beak -->
+  <path d="M68,126 C52,102 74,92 94,106 C80,112 76,120 74,132 Z" fill="#171b1f"/>
+  <path d="M152,126 C168,102 146,92 126,106 C140,112 144,120 146,132 Z" fill="#171b1f"/>
+</svg>

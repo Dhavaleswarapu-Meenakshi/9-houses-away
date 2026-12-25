@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <!-- Soft distant pines -->
+  <g fill="#123827">
+    <polygon points="40,180 65,108 90,180"/>
+    <polygon points="82,188 102,126 122,188"/>
+    <polygon points="180,178 202,118 224,178"/>
+    <polygon points="295,182 320,104 345,182"/>
+    <polygon points="425,186 446,128 467,186"/>
+    <polygon points="735,184 758,120 781,184"/>
+    <polygon points="860,180 886,104 912,180"/>
+    <polygon points="990,186 1012,124 1034,186"/>
+    <polygon points="1095,178 1122,108 1149,178"/>
+    <polygon points="1142,188 1166,130 1190,188"/>
+  </g>
+  <!-- Rolling snowy hills -->
+  <path d="M0,165 Q220,128 480,162 T960,148 T1200,164 L1200,220 L0,220 Z" fill="#efe4d2" opacity="0.22"/>
+  <path d="M0,182 Q300,148 610,182 T1200,168 L1200,220 L0,220 Z" fill="#f9f2e4"/>
+  <!-- Tiny warm cabin silhouettes on far edges -->
+  <g transform="translate(118, 126)" opacity="0.92">
+    <rect x="6" y="24" width="44" height="30" rx="2" fill="#234d38"/>
+    <polygon points="0,26 28,4 56,26" fill="#9c2932"/>
+    <path d="M0,26 Q28,6 56,26" fill="none" stroke="#f9f2e4" stroke-width="4" stroke-linecap="round"/>
+    <rect x="16" y="34" width="10" height="10" rx="2" fill="#f5cf73"/>
+    <rect x="32" y="34" width="10" height="10" rx="2" fill="#f5cf73"/>
+  </g>
+  <g transform="translate(1038, 124)" opacity="0.92">
+    <rect x="6" y="24" width="44" height="30" rx="2" fill="#234d38"/>
+    <polygon points="0,26 28,4 56,26" fill="#9c2932"/>
+    <path d="M0,26 Q28,6 56,26" fill="none" stroke="#f9f2e4" stroke-width="4" stroke-linecap="round"/>
+    <rect x="16" y="34" width="10" height="10" rx="2" fill="#f5cf73"/>
+    <rect x="32" y="34" width="10" height="10" rx="2" fill="#f5cf73"/>
+  </g>
+</svg>

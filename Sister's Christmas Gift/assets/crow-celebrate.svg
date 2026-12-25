@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="CAW-CAW celebrating">
+  <ellipse cx="110" cy="202" rx="38" ry="6" fill="#10291e" opacity="0.12"/>
+  <!-- Festive stars and confetti -->
+  <g>
+    <path d="M30,44 L34,54 L44,58 L34,62 L30,72 L26,62 L16,58 L26,54 Z" fill="#d4a03a"/>
+    <path d="M190,46 L193,54 L201,57 L193,60 L190,68 L187,60 L179,57 L187,54 Z" fill="#b62a35"/>
+    <rect x="44" y="102" width="9" height="5" rx="2" fill="#2d6a4f" transform="rotate(-24 44 102)"/>
+    <rect x="172" y="110" width="9" height="5" rx="2" fill="#d4a03a" transform="rotate(28 172 110)"/>
+    <circle cx="64" cy="30" r="4" fill="#b62a35"/>
+    <circle cx="158" cy="26" r="4" fill="#2d6a4f"/>
+  </g>
+  <g transform="translate(0, -14)">
+    <!-- Tail -->
+    <path d="M74,148 L36,162 L44,144 L34,136 L72,134 Z" fill="#191e22"/>
+    <!-- Happy kicking feet -->
+    <g stroke="#c98c1e" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M95,172 L86,191 M86,191 L74,191 M86,191 L82,198 M86,191 L95,196"/>
+      <path d="M125,172 L134,191 M134,191 L125,196 M134,191 L138,198 M134,191 L146,191"/>
+    </g>
+    <!-- Body -->
+    <ellipse cx="110" cy="134" rx="48" ry="50" fill="#1e2429"/>
+    <ellipse cx="112" cy="142" rx="33" ry="34" fill="#2d363e"/>
+    <!-- Wings wide cheering -->
+    <path d="M70,122 C36,96 28,62 50,58 C56,82 64,102 78,112 Z" fill="#171b1f"/>
+    <path d="M150,122 C184,96 192,62 170,58 C164,82 156,102 142,112 Z" fill="#171b1f"/>
+    <!-- Head -->
+    <circle cx="110" cy="84" r="39" fill="#1e2429"/>
+    <!-- Santa Hat -->
+    <path d="M72,62 C78,24 128,12 162,36 C168,42 174,52 172,60 C158,48 136,44 114,50 Z" fill="#b62a35"/>
+    <rect x="68" y="54" width="84" height="16" rx="8" fill="#fdf6e8"/>
+    <circle cx="172" cy="60" r="10" fill="#fdf6e8"/>
+    <!-- Happy arched eyes -->
+    <path d="M84,86 Q96,72 108,86" fill="none" stroke="#fffdf8" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M112,86 Q124,72 136,86" fill="none" stroke="#fffdf8" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- Rosy cheeks -->
+    <ellipse cx="81" cy="95" rx="7" ry="4" fill="#d96b73" opacity="0.65"/>
+    <ellipse cx="139" cy="95" rx="7" ry="4" fill="#d96b73" opacity="0.65"/>
+    <!-- Wide open beak -->
+    <path d="M96,95 L124,95 L110,111 Z" fill="#ebb23d" stroke="#c98c1e" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M100,102 L120,102 L110,119 Z" fill="#d18d19"/>
+    <path d="M102,100 L118,100 L110,111 Z" fill="#8f252e"/>
+    <!-- Scarf -->
+    <path d="M77,115 Q110,127 143,115" fill="none" stroke="#b62a35" stroke-width="10" stroke-linecap="round"/>
+    <path d="M126,119 L142,144 L152,137 L137,115 Z" fill="#a1222c"/>
+    <path d="M130,124 L140,120 M136,133 L146,129" stroke="#f0cb72" stroke-width="2"/>
+  </g>
+</svg>
