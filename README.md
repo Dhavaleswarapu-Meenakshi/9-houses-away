@@ -1,105 +1,66 @@
 # 9 Houses Away 🎄
 
-A small, interactive Christmas surprise website built with HTML, CSS, and vanilla JavaScript.
+A personalised, interactive Christmas storybook website created by a younger sister for her older sister — starring **CAW-CAW**, an overconfident cartoon crow detective wearing a red Santa hat.
 
-Created as a personal digital Christmas gift, this project combines a playful detective adventure, interactive surprises, and festive animations into a lightweight, browser-based experience.
+**Live site (GitHub Pages):** https://dhavaleswarapu-meenakshi.github.io/9-houses-away/
 
-## ✨ Features
+Everything runs **100% locally** using plain HTML5, CSS3, and vanilla JavaScript. There are no frameworks, no paid APIs, no accounts, and no external dependencies required.
 
-- **Interactive Christmas Adventure:** A story-driven experience with clues, challenges, and surprises.
-- **Detective Mystery:** Solve a sequence of clues to unlock the Christmas room.
-- **Interactive Gift Room:** Discover and open hidden presents through clickable elements.
-- **Personality Quiz:** A lighthearted quiz based on everyday habits and personality.
-- **Digital Christmas Awards:** Fun, personalized awards presented by the project's crow detective.
-- **Open When Messages:** A collection of messages for different moments.
-- **Interactive Story:** A short branching story with unexpected outcomes.
-- **Christmas Movie Night Invitation:** A special invitation to enjoy a movie together at home.
-- **Animated Visuals:** Festive decorations, snowfall, transitions, and character animations.
-- **Optional Audio:** Background music and character narration using browser-supported audio capabilities.
-- **Responsive Design:** Designed to work on both desktop and mobile devices.
-- **Offline-Friendly:** Runs locally without a backend or external API dependencies.
-
-## 🛠️ Built With
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- SVG illustrations
-- Web Audio API
-- Web Speech API
-
-## 📁 Project Structure
+## Project Structure
 
 ```text
 9-houses-away/
-│
-├── index.html
-├── style.css
-├── script.js
-├── README.md
-├── verify_cawcaw.js
-│
-└── assets/
-    ├── crow-idle.svg
-    ├── crow-excited.svg
-    ├── crow-confused.svg
-    ├── crow-suspicious.svg
-    ├── crow-celebrate.svg
-    ├── crow-embarrassed.svg
-    ├── christmas-tree.svg
-    └── scene-hills.svg
+├── assets/
+│   ├── bouquet-closed.svg
+│   ├── bouquet-open.svg
+│   ├── christmas-tree.svg
+│   ├── crow-celebrate.svg
+│   ├── crow-confused.svg
+│   ├── crow-embarrassed.svg
+│   ├── crow-excited.svg
+│   ├── crow-idle.svg
+│   ├── crow-suspicious.svg
+│   ├── crow-wallet.svg
+│   └── scene-hills.svg
+├── index.html          # Zero-budget intro, storybook scenes, Secret Christmas Room & final letter
+├── script.js           # Music engine, cartoon crow voice, quizzes, detective game & 5 gifts
+├── style.css           # Deep green, cream, red & gold festive theme & responsive layouts
+└── README.md
 ```
 
-## 🚀 Run Locally
+## How to Run Locally
 
-No installation, package manager, or build process is required.
+1. Keep `index.html`, `style.css`, `script.js`, and the `assets/` folder together in the same root directory.
+2. Double-click **`index.html`** to open it in any modern browser (Chrome, Edge, Safari, Firefox, or Android Chrome).
+3. Start from **The Zero-Budget Christmas Project** screen and click **ENTER AT YOUR OWN RISK 😂** — gentle original Christmas bell music starts automatically after this first click (respecting browser autoplay rules) and takes you into the welcome screen.
+4. Top-right controls:
+   - **♪** — Toggle gentle background Christmas music (saved independently).
+   - **🗣️** — Toggle CAW-CAW's built-in browser voice (`SpeechSynthesis`; uses the closest cheerful higher-pitched English voice available on the device and gracefully falls back if unsupported). Every key speech bubble also has a **🔊** button to replay that line.
+   - **↺** — Restart the adventure from the beginning with a confirmation prompt.
 
-1. Clone the repository:
+## What's Inside
 
-   ```bash
-   git clone https://github.com/Dhavaleswarapu-Meenakshi/9-houses-away.git
-   ```
+- **Zero-Budget Christmas Intro** — Animated `₹5000` → `₹0` counter, floating decorations, and CAW-CAW inspecting an empty wallet before entering the welcome screen.
+- **Opening & First Surprises** — Welcome screen, dispatch note, Christmas Subscription membership card, and the 5-question Caw-Caw Challenge.
+- **Detective Mystery** — Three solvable clues (`Bookshelf` → `Christmas lights` → `Christmas tree`) with funny hints and retries.
+- **Secret Christmas Room** — Illustrated room with a bookshelf, snowy window, glowing fireplace, twinkling garlands, decorated Christmas tree, and a wandering interactive **CAW-CAW**. Five hidden gifts:
+  1. **Wrapped Flower Bouquet** (near the bookshelf) — blooms open with a sweet message.
+  2. **The Official Caw-Caw Awards** (near the tree) — 6 affectionate, personality-based awards presented one by one.
+  3. **The Caw-Caw Personality Quiz** (near the window) — 6-question quiz with scoring, retake, and `100%` sister compatibility finale.
+  4. **Open When... Letter Box** (near the fireplace) — 5 animated sealed envelopes.
+  5. **Mysterious Box** (near the tree) — 3-decision suspense story that unlocks the **Official Movie Night Invitation** after the plot twist.
+- **Final Glowing Star & Poem** — Unlocks only after all five gifts are opened, leading to the final personal poem and closing celebration.
 
-2. Navigate to the project directory:
+## How to Add Personal Photographs Later (Optional)
 
-   ```bash
-   cd 9-houses-away
-   ```
+The website looks complete without personal photographs. If you ever want to add your own later:
+1. Place image files inside `assets/` (for example: `assets/photo-1.jpg`).
+2. Add a relative `<img>` inside `index.html` (e.g., inside `#scene-closing` or `.parchment-letter`) with clean rounded border styling in `style.css`.
 
-3. Open `index.html` in a modern web browser.
+## GitHub Pages Deployment
 
-For the best experience, use a recent version of Chrome, Edge, or Firefox.
-
-## 🌐 Deployment
-
-This project can be hosted for free using **GitHub Pages**.
-
-1. Open the repository on GitHub.
-2. Navigate to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)` folder.
-5. Save the settings.
-
-Once deployment is complete, the website will be available at:
-
-```text
-https://dhavaleswarapu-meenakshi.github.io/9-houses-away/
-```
-
-## 🔒 Privacy & Compatibility
-
-- No backend or database is required.
-- No external API keys are needed.
-- No third-party libraries or CDN dependencies are required.
-- Browser audio and speech features depend on device and browser support.
-- Any locally stored progress or preferences remain in the visitor's browser.
-
-## 🎯 Project Purpose
-
-This project explores how fundamental web technologies can be used to create an engaging, interactive experience without relying on complex frameworks, paid services, or external infrastructure.
-
-It was built as a personal Christmas gift, with an emphasis on creativity, interaction, and thoughtful details.
-
----
-
-**Made with HTML, CSS, JavaScript, and a suspiciously hardworking crow.** 🐦🎄
+This repository is structured for **GitHub Pages** serving from the repository root:
+1. Keep `index.html`, `style.css`, `script.js`, `README.md`, and `assets/` at the **root** of the `main` branch (not inside a subfolder).
+2. In GitHub, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, choose **Deploy from a branch**, select **`main`** and **`/ (root)`**, then click **Save**.
+4. Your site will be published at: **https://dhavaleswarapu-meenakshi.github.io/9-houses-away/**
